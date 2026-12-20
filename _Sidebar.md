@@ -1,33 +1,26 @@
-### Rühmarada
-* [Avaleht](https://github.com/astridmp-mp/ryhmarada/blob/main/README.md)
-* [Lähteülesanne](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/sissejuhatus.md)
-* [Õpitulemused](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/opitulemused.md)
-* [Ajakava](https://github.com/astridmp-mp/ryhmarada/blob/main/WIKI/ajakava-üldine.md)
-* [Stardikomplekt](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/sprint-1.md)
-* [Näidispersoona](https://github.com/astridmp-mp/ryhmarada/blob/main/WIKI/persoonad.md)
-* [Näidisstsenaarium](https://github.com/astridmp-mp/ryhmarada/blob/main/WIKI/stsenaariumid.md)
-* [Küsitluse juhend](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/kysitlus.md)
-* [Hindamine](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/hindamine.md)
-* [AI reeglid](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/ai-reeglid.md)
-* [Sõnastik](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/sonastik.md)
+### RühmaRada
 
-### Meie digiloovtöö
-* [[Avaleht|Home]]
+- [Wiki avaleht](https://github.com/astridmp-mp/ryhmarada/wiki)
+- [Lähteülesanne ja õpitulemused](https://github.com/astridmp-mp/ryhmarada/blob/main/README.md)
+- [Ajakava](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/ajakava-sprindid.md)
+- [Õpilaste stardikomplekt](https://github.com/users/astridmp-mp/projects/1/views/6)
+- [Juhendid ja mallid](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/README.md)
+- [Küsitluse juhend](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/kysitlus.md)
+- [Hindamine](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/hindamine.md)
+- [Tehisaru kasutamine](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/ai-reeglid.md)
+- [Sõnastik](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/sonastik.md)
 
-### Projekti dokumentatsioon
-* [[Projekti kirjeldus|projekti-kirjeldus]]
-* [[Persoona|persoona]]
-* [[Stsenaarium|stsenaarium]]
-* [[Sarnaste lahenduste võrdlus|sarnaste-lahenduste-vordlus]]
-* [[Kasutuslood|kasutuslood]]
-* [[Mõistete kaart|moistete-kaart]]
-* [[Küsitluse tulemused|kysitluse-tulemused]]
-* [[Prototüüp|prototyyp]]
-* [[Kasutajakatsetused|kasutajakatsetused]]
-* [[Kasutusjuhend|kasutusjuhend]]
-* [[Vahekokkuvõtted|vahekokkuvotted]]
-* [[Lõppkokkuvõte|loppkokkuvote]]
+### Meie tööd
 
-### Kiirlingid
-* [Juhendid ja mallid](https://github.com/astridmp-mp/ryhmarada/blob/main/README.md)
-* [Kanban-tahvel](https://github.com/astridmp-mp/ryhmarada/projects)
+- [Projekti kirjeldus](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus)
+- [Küsitluse tulemused](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused)
+- [Persoona](https://github.com/astridmp-mp/ryhmarada/wiki/persoona)
+- [Stsenaarium](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium)
+- [Sarnaste lahenduste võrdlus](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus)
+- [Kasutuslood](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood)
+- [Mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart)
+- [Prototüüp](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp)
+- [Kasutajakatsetused](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused)
+- [Kasutusjuhend](https://github.com/astridmp-mp/ryhmarada/wiki/kasutusjuhend)
+- [Vahekokkuvõtted](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted)
+- [Lõppkokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/loppkokkuvote)
