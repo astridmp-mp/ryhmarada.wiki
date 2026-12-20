@@ -22,4 +22,8 @@ Mida teeksite järgmine kord teisiti?
 
 Mõelge koos kogu projektile tagasi. Leidke iga rühmaliikme kohta vähemalt üks tegevus või töötulemus, millega ta projekti panustas ja mis tal eriti hästi õnnestus. Pange see kirja ning selgitage, kuidas see aitas kaasa ühise eesmärgi saavutamisele.
 
+## Tehisaru kasutamine 4. sprindis
+
+Millist tehisaruvahendit kasutasite ja milleks? Kuidas kontrollisite selle vastuseid ning mida ise muutsite? Kui te tehisaru ei kasutanud, märkige ka see.
+
 **Abiks:** [4. sprint](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/sprint-4.md)
